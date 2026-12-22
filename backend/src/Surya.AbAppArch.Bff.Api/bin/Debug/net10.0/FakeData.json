@@ -1,0 +1,514 @@
+{
+  "Features": [
+    {
+      "Id": "a1234567-89ab-cdef-0123-456789abcdef",
+      "Code": "setup",
+      "Name": "Setup",
+      "Description": null,
+      "UriCode": "setup",
+      "ParentFeatureId": null,
+      "Ordinal": 0,
+      "featureSlices": null
+    },
+    {
+      "Id": "f1234567-89ab-cdef-0123-456789abcdef",
+      "Code": "currencies",
+      "Name": "Currencies",
+      "Description": null,
+      "UriCode": "currencies",
+      "ParentFeatureId": "a1234567-89ab-cdef-0123-456789abcdef",
+      "Ordinal": 1,
+      "Route": "setup/currencies",
+      "FeatureSlices": [
+        {
+          "Id": "f2234567-89ab-cdef-0123-456789abcdef",
+          "Code": "activeProposed",
+          "Name": "Active & proposed",
+          "UriCode": "active-proposed",
+          "Ordinal": 0
+        },
+        {
+          "Id": "f4234567-89ab-cdef-0123-456789abcdef",
+          "Code": "approvalPending",
+          "Name": "Approval pending",
+          "UriCode": "approval-pending",
+          "Ordinal": 1
+        },
+        {
+          "Id": "f3234567-89ab-cdef-0123-456789abcdef",
+          "Code": "archived",
+          "Name": "Archived",
+          "UriCode": "archived",
+          "Ordinal": 2
+        },
+        {
+          "Id": "8852aedb-2abf-4156-a1b0-94ba8998ad03",
+          "Code": "cancelled",
+          "Name": "Cancelled",
+          "UriCode": "cancelled",
+          "Ordinal": 3
+        }
+      ]
+    },
+    {
+      "Id": "b1234567-89ab-cdef-0123-456789abcdef",
+      "Code": "countries",
+      "Name": "Countries",
+      "Description": null,
+      "UriCode": "countries",
+      "ParentFeatureId": "a1234567-89ab-cdef-0123-456789abcdef",
+      "Ordinal": 2,
+      "Route": "setup/countries",
+      "FeatureSlices": [
+        {
+          "Id": "c1234567-89ab-cdef-0123-456789abcdef",
+          "Code": "activeProposed",
+          "Name": "Active & proposed",
+          "UriCode": "active-proposed",
+          "Ordinal": 0
+        },
+        {
+          "Id": "e1234567-89ab-cdef-0123-456789abcdef",
+          "Code": "approvalPending",
+          "Name": "Approval pending",
+          "UriCode": "approval-pending",
+          "Ordinal": 1
+        },
+        {
+          "Id": "d1234567-89ab-cdef-0123-456789abcdef",
+          "Code": "archived",
+          "Name": "Archived",
+          "UriCode": "archived",
+          "Ordinal": 2
+        },
+        {
+          "Id": "d2234567-89ab-cdef-0123-456789abcdef",
+          "Code": "cancelled",
+          "Name": "Cancelled",
+          "UriCode": "cancelled",
+          "Ordinal": 3
+        }
+      ]
+    },
+    {
+      "Id": "71234567-89ab-cdef-0123-456789abcdef",
+      "Code": "businessUnits",
+      "Name": "Business Units",
+      "UriCode": "business-units",
+      "ParentFeatureId": "a1234567-89ab-cdef-0123-456789abcdef",
+      "Ordinal": 3,
+      "Route": "setup/business-units",
+      "FeatureSlices": [
+        {
+          "Id": "72234567-89ab-cdef-0123-456789abcdef",
+          "Code": "activeProposed",
+          "Name": "Active & proposed",
+          "UriCode": "active-proposed",
+          "Ordinal": 0
+        },
+        {
+          "Id": "74234567-89ab-cdef-0123-456789abcdef",
+          "Code": "approvalPending",
+          "Name": "Approval pending",
+          "UriCode": "approval-pending",
+          "Ordinal": 1
+        },
+        {
+          "Id": "73234567-89ab-cdef-0123-456789abcdef",
+          "Code": "archived",
+          "Name": "Archived",
+          "UriCode": "archived",
+          "Ordinal": 2
+        },
+        {
+          "Id": "75234567-89ab-cdef-0123-456789abcdef",
+          "Code": "cancelled",
+          "Name": "Cancelled",
+          "UriCode": "cancelled",
+          "Ordinal": 3
+        }
+      ]
+    }
+  ],
+  "UserProfiles": [
+    {
+      "Id": "a250a6f9-5d45-4c03-8c3a-1431aa293196",
+      "Email": "developer@example.com",
+      "Name": "Developer",
+      "State": "Active",
+      "AvatarUrl": ""
+    }
+  ],
+  "UserFeatures": [
+    {
+      "UserId": "a250a6f9-5d45-4c03-8c3a-1431aa293196",
+      "FeatureId": "a1234567-89ab-cdef-0123-456789abcdef"
+    },
+    {
+      "UserId": "a250a6f9-5d45-4c03-8c3a-1431aa293196",
+      "FeatureId": "f1234567-89ab-cdef-0123-456789abcdef"
+    },
+    {
+      "UserId": "a250a6f9-5d45-4c03-8c3a-1431aa293196",
+      "FeatureId": "b1234567-89ab-cdef-0123-456789abcdef"
+    },
+    {
+      "UserId": "a250a6f9-5d45-4c03-8c3a-1431aa293196",
+      "FeatureId": "71234567-89ab-cdef-0123-456789abcdef"
+    }
+  ],
+  "StateMachines": [
+    {
+      "Id": "a346dd71-cf56-4fc5-9156-9e841dd32abe",
+      "Version": 1,
+      "Name": "CurrencyStateMachine",
+      "Module": "AbDsArch",
+      "EntityType": "Currency",
+      "Description": "",
+      "StartStateId": "fdff828c-88eb-4362-98d6-a31059c96afb",
+      "Triggers": [
+        {
+          "Id": "3db6f5be-2457-4da8-8fd7-2f4e2b7f43e1",
+          "Type": "IntegrationEvent",
+          "SchemaReference": "Surya.AbDsArch.Infrastructure.Write.Messaging.Currencies.DomainEventHandlers.CurrencyCreatedIntegrationEvent",
+          "Action": "SIGNAL",
+          "SignalId": "9138c9ff-6bc7-41aa-a356-5a7892085acf",
+          "IsStartTrigger": true
+        },
+        {
+          "Id": "95cc71a3-c056-43b2-9e73-f939a0aa54fa",
+          "Type": "IntegrationEvent",
+          "SchemaReference": "Surya.AbDsArch.Infrastructure.Write.Messaging.Currencies.DomainEventHandlers.CurrencyEditDraftCreatedIntegrationEvent",
+          "Action": "SIGNAL",
+          "SignalId": "71618d7d-7d1f-4d6a-8e39-1a2b8855d219"
+        }
+      ],
+      "Signals": [
+        {
+          "Id": "9138c9ff-6bc7-41aa-a356-5a7892085acf",
+          "Name": "Created",
+          "Category": "Event",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.CurrencyCreated"
+        },
+        {
+          "Id": "71618d7d-7d1f-4d6a-8e39-1a2b8855d219",
+          "Name": "Edited",
+          "Category": "Event",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.CurrencyEditDraftCreated"
+        },
+        {
+          "Id": "f80fd00c-55f3-4385-ab66-fdd6f291a2a0",
+          "Name": "Archive",
+          "Category": "Command",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.ArchiveCurrency"
+        },
+        {
+          "Id": "03a25f4c-2901-4f63-a3f2-f50f8c385248",
+          "Name": "Cancel",
+          "Category": "Command",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.CancelCurrency"
+        },
+        {
+          "Id": "b7260567-6a95-4ae6-b090-7f66d3d0be8a",
+          "Name": "Activate",
+          "Category": "Command",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.ActivateCurrency"
+        },
+        {
+          "Id": "9a4a2af0-16aa-4bf0-89f3-a5c8248eeb20",
+          "Name": "Approve",
+          "Category": "Command",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.FinalizeCurrencyDraft"
+        },
+        {
+          "Id": "734d9e60-c643-4366-87b4-f932f8ac60dd",
+          "Name": "Reject",
+          "Category": "Command",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.FinalizeCurrencyDraft"
+        },
+        {
+          "Id": "43d00870-865e-4667-83fb-4c4711365c9d",
+          "Name": "Withdraw",
+          "Category": "Command",
+          "SchemaReference": "Surya.AbDsArch.Domain.Currencies.FinalizeCurrencyDraft"
+        }
+      ],
+      "States": [
+        {
+          "Id": "fdff828c-88eb-4362-98d6-a31059c96afb",
+          "Name": "Start",
+          "IsStartState": true,
+          "ColorName": "gray",
+          "IconName": "circleHint",
+          "Transitions": [
+            {
+              "Id": "0ebc8d6a-045a-4d71-85d0-81f41f44d9ea",
+              "Name": "Create",
+              "ActionCode": "Create",
+              "SignalId": "9138c9ff-6bc7-41aa-a356-5a7892085acf",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Created",
+              "ActionCategory": 2,
+              "ToStateId": "f0fd4cbf-afc7-40b0-9d29-2bb9af0f0f53"
+            }
+          ]
+        },
+        {
+          "Id": "f0fd4cbf-afc7-40b0-9d29-2bb9af0f0f53",
+          "Name": "Draft",
+          "ColorName": "gray",
+          "IconName": "circleHint",
+          "Transitions": [
+            {
+              "Id": "b3f712ec-a931-46d0-a421-c4f72260bccb",
+              "Name": "Approve",
+              "ActionCode": "Approve",
+              "SignalId": "9a4a2af0-16aa-4bf0-89f3-a5c8248eeb20",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Approved",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Activated"
+              }
+            },
+            {
+              "Id": "11e95333-945b-42ca-a623-a54ea96fdb1d",
+              "Name": "Cancel",
+              "ActionCode": "Cancel",
+              "SignalId": "03a25f4c-2901-4f63-a3f2-f50f8c385248",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Cancelled",
+              "ActionCategory": 2,
+              "ToStateId": "4d65a0f0-7ebc-4fd3-8a8e-f6e64aef3d43",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Cancelled"
+              }
+            }
+          ]
+        },
+        {
+          "Id": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+          "Name": "Active",
+          "ColorName": "green",
+          "IconName": "checkmark",
+          "Transitions": [
+            {
+              "Id": "ebfdfff1-42f6-4f80-a097-4f4f88cff2d6",
+              "Name": "Edit",
+              "ActionCode": "Edit",
+              "SignalId": "71618d7d-7d1f-4d6a-8e39-1a2b8855d219",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Edit requested",
+              "ActionCategory": 2,
+              "ToStateId": "cbb1e5c3-8b9a-4c8c-9b0d-7e7e089f0a1d"
+            },
+            {
+              "Id": "922c669a-bbb8-4e99-ae22-d77063f4d6fd",
+              "Name": "Archive",
+              "ActionCode": "Archive",
+              "SignalId": "f80fd00c-55f3-4385-ab66-fdd6f291a2a0",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Archive requested",
+              "ActionCategory": 2,
+              "ToStateId": "ad5d34e0-08d5-4da7-8819-b041e3a98cea"
+            }
+          ]
+        },
+        {
+          "Id": "cbb1e5c3-8b9a-4c8c-9b0d-7e7e089f0a1d",
+          "Name": "Edit approval pending",
+          "ColorName": "cornflower",
+          "IconName": "edit",
+          "Transitions": [
+            {
+              "Id": "06da1d9b-3ab7-46f9-bfdf-13ec81795123",
+              "Name": "Approve",
+              "ActionCode": "Approve",
+              "SignalId": "9a4a2af0-16aa-4bf0-89f3-a5c8248eeb20",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Edited",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "EditDraftFinalized"
+              }
+            },
+            {
+              "Id": "16da1d9b-3ab7-46f9-bfdf-13ec81795123",
+              "Name": "Withdraw",
+              "ActionCode": "Withdraw",
+              "SignalId": "43d00870-865e-4667-83fb-4c4711365c9d",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Withdrawn",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "EditDraftDeleted"
+              }
+            },
+            {
+              "Id": "26da1d9b-3ab7-46f9-bfdf-13ec81795123",
+              "Name": "Reject",
+              "ActionCode": "Reject",
+              "SignalId": "734d9e60-c643-4366-87b4-f932f8ac60dd",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Rejected",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "EditDraftDeleted"
+              }
+            }
+          ]
+        },
+        {
+          "Id": "ad5d34e0-08d5-4da7-8819-b041e3a98cea",
+          "Name": "Archive approval pending",
+          "ColorName": "red",
+          "IconName": "archive",
+          "Transitions": [
+            {
+              "Id": "bd52d0e8-a90c-4d05-8222-285d4b555416",
+              "Name": "Approve",
+              "ActionCode": "Approve",
+              "SignalId": "9a4a2af0-16aa-4bf0-89f3-a5c8248eeb20",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Archived",
+              "ActionCategory": 2,
+              "ToStateId": "b4de2dc7-4382-426d-8092-fe00803ac7f4",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Archived"
+              }
+            },
+            {
+              "Id": "73271a86-e5a6-4eab-9859-90572137be54",
+              "Name": "Withdraw",
+              "ActionCode": "Withdraw",
+              "SignalId": "43d00870-865e-4667-83fb-4c4711365c9d",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Withdrawn",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Activated"
+              }
+            },
+            {
+              "Id": "02d6002c-77ad-4d06-978c-d27ad1d045a2",
+              "Name": "Reject",
+              "ActionCode": "Reject",
+              "SignalId": "734d9e60-c643-4366-87b4-f932f8ac60dd",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Rejected",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Activated"
+              }
+            }
+          ]
+        },
+        {
+          "Id": "b4de2dc7-4382-426d-8092-fe00803ac7f4",
+          "Name": "Archived",
+          "ColorName": "red",
+          "IconName": "archive",
+          "Transitions": [
+            {
+              "Id": "4f021eb0-f6a1-4a3b-9fed-7c85bba62a45",
+              "Name": "Activate",
+              "ActionCode": "Activate",
+              "SignalId": "b7260567-6a95-4ae6-b090-7f66d3d0be8a",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Activation requested",
+              "ActionCategory": 2,
+              "ToStateId": "7c35a357-7289-4d63-9a12-05444dd250f4"
+            }
+          ]
+        },
+        {
+          "Id": "7c35a357-7289-4d63-9a12-05444dd250f4",
+          "Name": "Activate approval pending",
+          "ColorName": "red",
+          "IconName": "archive",
+          "Transitions": [
+            {
+              "Id": "bf9b682f-ca81-4c5b-b287-4e669d9051fe",
+              "Name": "Approve",
+              "ActionCode": "Approve",
+              "SignalId": "9a4a2af0-16aa-4bf0-89f3-a5c8248eeb20",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Activated",
+              "ActionCategory": 2,
+              "ToStateId": "5988ea56-f3c2-49ca-9cb5-57d8c1cb2e1b",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Activated"
+              }
+            },
+            {
+              "Id": "9fa1bb7c-dea5-4218-a8f9-a5be7f98f36a",
+              "Name": "Withdraw",
+              "ActionCode": "Withdraw",
+              "SignalId": "43d00870-865e-4667-83fb-4c4711365c9d",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Withdrawn",
+              "ActionCategory": 2,
+              "ToStateId": "b4de2dc7-4382-426d-8092-fe00803ac7f4",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Archived"
+              }
+            },
+            {
+              "Id": "8b10ffa9-c122-433b-b921-7057e117ef8f",
+              "Name": "Reject",
+              "ActionCode": "Reject",
+              "SignalId": "734d9e60-c643-4366-87b4-f932f8ac60dd",
+              "IsPrimary": false,
+              "IsDestructive": false,
+              "CompletedDisplayName": "Rejected",
+              "ActionCategory": 2,
+              "ToStateId": "b4de2dc7-4382-426d-8092-fe00803ac7f4",
+              "Emit": {
+                "SchemaRef": "StateMachine.Event.WorkflowOutcomeReached",
+                "Outcome": "Archived"
+              }
+            }
+          ]
+        },
+        {
+          "Id": "4d65a0f0-7ebc-4fd3-8a8e-f6e64aef3d43",
+          "Name": "Cancelled",
+          "ColorName": "red",
+          "IconName": "cancel",
+          "Transitions": [],
+          "Terminal": true
+        }
+      ]
+    }
+  ]
+}

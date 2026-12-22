@@ -1,0 +1,15 @@
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/bin/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.deps.json
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/bin/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/bin/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.pdb
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/bin/Debug/net10.0/Surya.AbAppArch.Bff.Application.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/bin/Debug/net10.0/Surya.AbAppArch.Bff.Application.pdb
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.csproj.AssemblyReference.cache
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.AssemblyInfoInputs.cache
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.AssemblyInfo.cs
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.csproj.CoreCompileInputs.cache
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.Ab.25C223B8.Up2Date
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/refint/Surya.AbAppArch.Bff.Infrastructure.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/Surya.AbAppArch.Bff.Infrastructure.pdb
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Infrastructure/obj/Debug/net10.0/ref/Surya.AbAppArch.Bff.Infrastructure.dll

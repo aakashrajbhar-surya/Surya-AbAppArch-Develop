@@ -1,0 +1,12 @@
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/bin/Debug/net10.0/Surya.AbAppArch.Bff.Application.deps.json
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/bin/Debug/net10.0/Surya.AbAppArch.Bff.Application.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/bin/Debug/net10.0/Surya.AbAppArch.Bff.Application.pdb
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.csproj.AssemblyReference.cache
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.AssemblyInfoInputs.cache
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.AssemblyInfo.cs
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.csproj.CoreCompileInputs.cache
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/refint/Surya.AbAppArch.Bff.Application.dll
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/Surya.AbAppArch.Bff.Application.pdb
+/home/aakashrajbhar/Programming/Surya.AbAppArch-develop(1)/Surya.AbAppArch-develop/backend/src/Surya.AbAppArch.Bff.Application/obj/Debug/net10.0/ref/Surya.AbAppArch.Bff.Application.dll
